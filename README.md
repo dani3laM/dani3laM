@@ -8,7 +8,6 @@ I work on **robotics software and embedded systems**. I'm a double-major student
 
 - **[CHASKI](https://github.com/Proyecto-Cuadrupedo)**: open-source quadruped robot, a joint project of RAS Uniandes, SinfonIA and Robocol. As project lead I set technical priorities and coordinate the team. We built the simulation-to-hardware pipeline in ROS 2 Jazzy: robot model in URDF/Xacro, simulation in Gazebo, and motion control with ros2_control and CHAMP, based on SpotMicro.
 - **[SinfonIA](https://github.com/SinfonIAUniandes)**: manipulation team. ROS 2 interfaces (messages and services) for manipulation and human-robot interaction on the Pepper and NAO humanoid robots.
-- **[Robocol](https://github.com/Robocol-Rover)**: former sensing lead, integrating sensors on the team's exploration rover.
 
 #### Other projects
 
